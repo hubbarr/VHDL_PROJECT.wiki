@@ -7,6 +7,7 @@ Explain your design - Include a top level block diagram
 Separate hardware blocks into different sections (or pages)
 
 Contributions
+
 Rick Hubbard - The man, the myth, the legend - Leader - Coordinator - Just all around good guy
 
 Austin Schaper - Code Junkie - Fashionista - Doesn't own a clock
