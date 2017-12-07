@@ -8,6 +8,8 @@ Design
 
 The design of our project is built in two main components, we have a VGA block that initiates and runs the VGA component of the FPGA and we have a image generator block that allows us to draw to the screen through the FPGA. 
 
+
+
 Explain your design - Include a top level block diagram
 Separate hardware blocks into different sections (or pages)
 
@@ -21,17 +23,21 @@ The project was not broken into parts but we met every day in the lab and worked
 
 Known Issues (if any)
 
-Issues: There are no known issues at this time, we performed extensive debugging of our game.   
+Issues: There are a few issues that exist within the game itself, but it was difficult to debug these issues as they were not consistent issues. The conclusion that we came too was that the board was having a hard time deciphering some of our code in regards to collision detection and caused the game character to glitch. 
  
-Possible Solutions: 
+Possible Solutions: A solution would be to go back through and fully optimize the code. We instituted a temporary fix which if the game glitched the character was reset to its last known position. This fix seems to have smoothed out game play and eliminated most of the glitches in the game. 
 
 Intellectual Property
 
 IP: What is your IP in all of your code? Highlight the code that you have written from scratch
 
-The VGA component of the project is the only part of our project that was not created by our team. We found this package on eewiki as a tutorial into how to design and implement VGA on an FPGA. 
+The VGA component of the project of our project was not created by our team. We found this package on eewiki as a tutorial into how to design and implement VGA on an FPGA. 
 
 The website where this code can be found is : https://eewiki.net/pages/viewpage.action?pageId=15925278
+
+The keyboard interface and debouncer program came from eewiki as well, these provided the necessary files and processes in order to implement a keyboard into our project. 
+
+The website where this code can be found is : https://eewiki.net/pages/viewpage.action?pageId=28278929
 
 Merits: 
 Thanks to the group of Kevin Rapsard, Aaron Brown and Christopher Karam for helping us to incorporate the keyboard as a peripheral in our project. 
