@@ -5,6 +5,7 @@ Welcome to our 287 VHDL Design Project. The concept for our project is to create
 Our maze requires you to navigate a maze but it is not as simple as just finding the exit. The exit is blocked by a gate that is only unlocked by retrieving a key that is located at a different location in the maze. The game consists of three levels that get progressively harder to solve. 
 
 Design 
+![](https://github.com/hubbarr/VHDL_PROJECT/blob/master/block.jpg?raw=true)
 
 The design of our project is built in two main components, we have a VGA block that initiates and runs the VGA component of the FPGA and we have a image generator block that allows us to draw to the screen through the FPGA. 
 
