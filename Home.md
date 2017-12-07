@@ -33,7 +33,8 @@ The VGA component of the project is the only part of our project that was not cr
 
 The website where this code can be found is : https://eewiki.net/pages/viewpage.action?pageId=15925278
 
-Merits: This project was created in a community lab where many students were working on their own projects so questions and ideas were being bounced off of anyone and everyone. While we did not use anyone else's code or methods in general we would like to thank our classmates for helping to answer any questions we may have had.   
+Merits: 
+Thanks to the group of Kevin Rapsard, Aaron Brown and Christopher Karam for helping us to incorporate the keyboard as a peripheral in our project. 
 
 Conclusion
 
