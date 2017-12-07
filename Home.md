@@ -8,7 +8,7 @@ Design
 
 ![](https://github.com/hubbarr/VHDL_PROJECT/blob/master/block.jpg?raw=true)
 
-https://github.com/hubbarr/VHDL_PROJECT/blob/master/image%20(1).jpeg
+![](https://github.com/hubbarr/VHDL_PROJECT/blob/master/image%20(1).jpeg)
 
 ![](https://github.com/hubbarr/VHDL_PROJECT/blob/master/image.jpeg)
 
