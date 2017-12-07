@@ -8,6 +8,10 @@ Design
 
 ![](https://github.com/hubbarr/VHDL_PROJECT/blob/master/block.jpg?raw=true)
 
+![](https://github.com/hubbarr/VHDL_PROJECT/blob/master/image.jpeg)
+
+
+
 The design of our project is built in three main components, we have a VGA block that initiates and runs the VGA component of the FPGA and we have a image generator block that allows us to draw to the screen through the FPGA and there is also . 
 
 
