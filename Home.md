@@ -2,7 +2,7 @@ Welcome to the VHDL_PROJECT wiki!
 
 Welcome to our 287 VHDL Design Project. The concept for our project is to create a maze game on an FPGA using VHDL. We came up with this concept by merging several different ideas that we had until we came up with one that was in scope with our knowledge and ability with VHDL. 
 
-Our maze requires you to navigate a maze but it is not as simple as just finding the exit. The exit is blocked by a gate that is only unlocked by retrieving a key that is located at a different location in the maze. The game consists of three levels that get progressively harder to solve. 
+Our maze requires you to navigate a maze but it is not as simple as just finding the exit. The exit is blocked by a gate that is only unlocked by retrieving a key that is located at a different location in the maze. The game consists of two levels that get progressively harder to solve. 
 
 Design 
 
